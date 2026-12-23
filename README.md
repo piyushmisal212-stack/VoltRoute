@@ -3,6 +3,8 @@
 MINOR is a local EV dispatch prototype from MIT Academy of Engineering. Version 2.0 adds nationwide pin-to-pin planning, timed multi-event simulation, and a portable Windows launcher. The existing Pune research workflow and all five original demos remain available.
 <img width="1864" height="1029" alt="Screenshot 2026-12-23 130129" src="https://github.com/user-attachments/assets/e612efc1-dbc5-493a-bc7f-f2895553f929" />
 
+Video demonstration - https://youtu.be/WetLBmh80B0 
+
 ## Windows installer
 
 Run `dist/MINOR-Setup.exe` for a per-user installation. Setup adds Start Menu shortcuts and offers an optional desktop shortcut. Close MINOR before uninstalling it from Windows Installed Apps or the **Uninstall MINOR** Start Menu shortcut. Settings and logs in `%LOCALAPPDATA%\MINOR` are kept.
