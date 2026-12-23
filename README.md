@@ -1,7 +1,7 @@
 # MINOR 2.0 · EV Dispatch Intelligence
 
 MINOR is a local EV dispatch prototype from MIT Academy of Engineering. Version 2.0 adds nationwide pin-to-pin planning, timed multi-event simulation, and a portable Windows launcher. The existing Pune research workflow and all five original demos remain available.
-<img width="1493" height="878" alt="Screenshot 2026-12-15 170837" src="https://github.com/user-attachments/assets/8ea6d829-cc6d-41ed-984d-f8e749d35dc6" />
+<img width="1864" height="1029" alt="Screenshot 2026-12-23 130129" src="https://github.com/user-attachments/assets/e612efc1-dbc5-493a-bc7f-f2895553f929" />
 
 ## Windows installer
 
