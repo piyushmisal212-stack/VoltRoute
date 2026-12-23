@@ -1,0 +1,47 @@
+{
+  "Central Pune": {
+    "nodes": [
+      ["O",18.51610,73.84172,"Deccan Gymkhana · Goodluck Chowk"],
+      ["D",18.51955,73.85533,"Shaniwar Wada · Shivaji Road"],
+      ["A",18.51665,73.84615,"Deccan approach"],
+      ["B",18.51755,73.85015,"Central river crossing"],
+      ["C",18.5199,73.8523,"Shaniwar approach"],
+      ["N1",18.5205,73.844,"FC Road junction"],
+      ["N2",18.5235,73.8486,"North crossing"],
+      ["N3",18.5233,73.854,"Shivaji Nagar approach"],
+      ["S1",18.5121,73.843,"South approach"],
+      ["S2",18.5127,73.8494,"South crossing"],
+      ["S3",18.5150,73.8559,"Mandai approach"],
+      ["W1",18.5101,73.8389,"Prabhat Road"],
+      ["W2",18.5094,73.8513,"Outer south corridor"],
+      ["E1",18.5151,73.8597,"East junction"],
+      ["E2",18.5211,73.8618,"East approach"]
+    ],
+    "roads": [
+      ["O","A",37,0,1],["A","B",40,0,0],["B","C",35,0,1],["C","D",30,0,0],
+      ["O","N1",37,0,0],["N1","N2",44,0,1],["N2","N3",39,0,0],["N3","D",35,0,1],
+      ["O","S1",32,0,0],["S1","S2",36,0,1],["S2","S3",35,0,0],["S3","D",31,0,1],
+      ["N1","A",26,0,0],["A","S2",30,0,0],["B","N2",31,0,0],["C","N3",28,0,0],
+      ["O","W1",34,0,0],["W1","W2",48,0,0],["W2","E1",42,0,1],["E1","E2",38,0,0],
+      ["E2","D",35,0,0],["S3","E1",28,0,0],["W2","S2",28,0,0]
+    ],
+    "stations": [["N2","North logistics charger",60],["S2","South depot charger",35],["E1","East depot charger",90,"CCS2",false]]
+  },
+  "Dehu–Shirdi corridor": {
+    "nodes": [
+      ["O",18.693,73.724,"Dehu Phata"],["D",19.689,74.378,"Shirdi Airport"],
+      ["A",18.846,73.872,"Chakan corridor"],["B",19.017,74.006,"Bridge west"],
+      ["C",19.020,74.009,"Bridge east"],["J",19.302,74.159,"Regional junction"],
+      ["N1",19.080,73.852,"Northern bypass"],["N2",19.250,73.967,"Northern depot"],
+      ["S1",18.830,74.090,"Southern corridor"],["S2",19.120,74.325,"Eastern bypass"],
+      ["E1",19.451,74.425,"Airport approach"]
+    ],
+    "roads": [
+      ["O","A",61,27,4],["A","B",62,23,3],["B","C",35,0.4,0],["C","J",58,39,4],["J","D",63,63.6,4],
+      ["A","N1",52,36,4],["N1","N2",50,22,3],["N2","J",56,28.4,3],
+      ["O","S1",55,49,6],["S1","S2",55,52,5],["S2","E1",54,48,3],["E1","D",55,32,4],
+      ["C","S2",52,42,3],["N2","D",57,86,5],["J","E1",58,38,4]
+    ],
+    "stations": [["A","Dispatch corridor depot",90],["N2","Northern logistics depot",120],["E1","Airport approach depot",90]]
+  }
+}

@@ -1,0 +1,23 @@
+.road-map {
+    background: #e4ebf0;
+    border: 1px solid #637b8e;
+    border-radius: .45rem;
+    height: min(490px, 63vh);
+    min-height: 300px;
+    position: relative;
+    width: 100%;
+}
+.road-map:fullscreen { height: 100%; width: 100%; border-radius: 0; }
+.map-tools { display: flex; align-items: center; flex-wrap: wrap; gap: .5rem .85rem; margin-bottom: .5rem; }
+.map-tools button, .map-tools input[type=search] {
+    color: inherit; font: inherit; padding: .25rem .55rem; background: transparent;
+    border: 1px solid #688295; border-radius: .33rem;
+}
+.map-tools button { cursor: pointer; }
+.map-tools label { font-size: .82rem; white-space: nowrap; cursor: pointer; display: inline-flex; align-items: center; gap: .2rem; }
+.map-tools form { display: flex; gap: .3rem; flex-wrap: wrap; }
+.map-status { min-height: 1.2rem; margin: .25rem 0; font-size: .83rem; }
+.road-map .leaflet-control-attribution { font-size: 10px; }
+.journey-pin { display: grid; place-items: center; width: 23px; height: 23px; border: 2px solid #fff;
+    border-radius: 50%; color: #fff; font-weight: bold; box-shadow: 0 1px 4px #283747; }
+
